@@ -50,10 +50,4 @@ NuGet 套件：安裝 LiveCharts.Wpf。
 
 點擊 存檔 JSON 或 存檔 CSV，儲存目前篩選出的資料。
 
-繳交與展示資訊
 
-GitHub 儲存庫：[請填入你的 GitHub 連結]
-
-YouTube 展示影片（約 1～2 分鐘，公開）：[請填入你的 YouTube 連結]
-
-文件報告：搭配 WpfAppfinal_寵物遺失啟事專題報告.docx 補上實際執行截圖後轉存 PDF 繳交。
